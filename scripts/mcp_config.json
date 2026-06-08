@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "knowledge-base": {
+      "command": "python",
+      "args": ["scripts/mcp_kb_server.py"],
+      "cwd": "."
+    }
+  }
+}
